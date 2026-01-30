@@ -1,0 +1,210 @@
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 0%;
+    background: linear-gradient(to top right, rgba(37, 126, 177, 1),rgba(20, 173, 33, 1));
+    }
+
+ /*-------------------------------------------------------------------
+   #HEADER
+   -------------------------------------------------------------------*/
+
+
+
+header{
+    height: 100px;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.148);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+     }
+     
+
+     .header--menuburger{
+        width: 50px;            
+        height: 50px;
+        border-radius:  4px;
+        cursor: pointer;            
+        padding: 0.5rem;
+        border-radius: 1rem; 
+        box-shadow:  inset -9px -9px 9px rgba(255, 255, 255, 0.5),inset 9px 9px 9px rgba(110, 119, 134, 0.6);
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.1);
+        -webkit-backdrop-filter: blur(10px);
+        border: none;
+    }
+    
+    .header--menuburger:hover {
+        opacity: 0.01;        
+    }
+
+     .header--flex-container-links{ 
+        display: flex;
+        flex-direction: column; 
+        gap: 6px;}
+        
+        
+     
+/* -----------------------BUTTONS------------------------------ */
+
+
+        .header--btn{text-decoration: none;
+                     color: rgb(255, 255, 255);
+                     background-color: rgb(255, 255, 255);
+                   
+                    padding: 0.5rem;
+                    border-radius: 1rem; 
+                    /* gap: 10px; */
+                    box-shadow:  inset -9px -9px 9px rgba(255, 255, 255, 0.5),inset 9px 9px 9px rgba(110, 119, 134, 0.6);
+                    backdrop-filter: blur(10px);
+                    background: rgba(255, 255, 255, 0.1);
+                    -webkit-backdrop-filter: blur(10px);
+                     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+                     font-family: "Fira Sans Condensed", sans-serif;
+                     font-weight: 700;
+                     font-style: normal;}
+
+        .header--btn_signup{
+                   border-radius:  4px;}
+
+        .header--btn_login{
+           }
+
+
+     /* a{background-color:rgba(37, 177, 49, 1);
+            padding: 20px 40px;
+            border-radius: 100px;
+            letter-spacing: 1.5px;
+            font-size: 30px;
+            color: white;
+            width:15.6rem;} 
+
+             .header--btn-white{}
+             .header--btn-green{}*/
+
+       
+             
+
+ /*-------------------------------------------------------------------
+   #MAIN
+   -------------------------------------------------------------------*/
+
+main{}
+
+
+
+.container{
+    height:400px;
+    padding: 20px;}
+    
+    h1{
+        margin: 0%;
+        padding-top: 100px;
+        color: white;
+        font-size: 50px;
+        font-family: "Fira Sans Condensed", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+    
+
+    }
+
+    p{
+        padding: 10px;
+        color: white;
+        font-family: "Fira Sans Condensed", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    
+    .main--container_text{}
+
+
+
+
+
+
+
+
+  
+             
+.card{
+    width: 200px;
+    padding: 10px;
+    margin-left: 80px;
+    justify-content: center;
+    background-color: #dce2ea29;
+     border-radius:  4px;
+    box-shadow: 9px 9px 16px rgba(110, 119, 134, 0.6), -9px -9px 16px rgba(255, 255, 255, 0.5);
+   }
+    
+    
+     h2{padding: 10px;
+        justify-content: center;
+        font-size: 30px;
+        font-family: "Fira Sans Condensed", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        padding: 0px;
+        margin: 0px;
+        
+     }
+
+     .card_text{
+        font-size: 20px;
+        font-family: "Fira Sans Condensed", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        padding: 0px;
+        margin: 0px;
+     }
+
+
+
+
+
+
+
+
+.container-btn{
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 20px;
+   }
+
+     .main--btn{}     
+
+
+
+
+
+
+ /*-------------------------------------------------------------------
+   #FOOTER
+   -------------------------------------------------------------------*/
+     
+footer{
+    height: 100px;
+    /*background-color: rgb(186, 166, 94);*/
+    }
+    
+
+    .footer_container{
+        margin-left: 25px;
+        margin-right: 25px;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .footer_mentionlegale{
+        margin: 20px;
+        display: flex;
+        justify-content: space-around;
+        
+    }
+
